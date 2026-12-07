@@ -1,0 +1,50 @@
+{
+  "name": "@reneturcios/cron-for-agents",
+  "version": "1.0.0",
+  "description": "Explain cron expressions in plain English and compute the next run times, built for agents and the humans who schedule them. Zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "cron-for-agents": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/cron-for-agents.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/cron-for-agents#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/cron-for-agents/issues"
+  },
+  "keywords": [
+    "cron",
+    "crontab",
+    "scheduler",
+    "cli",
+    "developer-tools",
+    "automation",
+    "explain",
+    "next-run",
+    "claude-code",
+    "cursor",
+    "agents"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
